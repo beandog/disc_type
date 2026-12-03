@@ -168,7 +168,6 @@ int main(int argc, char **argv) {
 
 	}
 
-	int fd;
 	char directory[PATH_MAX];
 
 	memset(directory, '\0', PATH_MAX);
